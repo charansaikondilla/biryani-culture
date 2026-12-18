@@ -131,3 +131,5 @@ body.menu-banners-visible .christmas-rail{visibility:visible;opacity:1;pointer-e
 @media(max-width:900px){.top .stage.category-stage{height:385px}.top .category-plates{grid-template-columns:repeat(2,minmax(0,1fr))}.top .category-stage .plate img{height:230px}.top .category-stage .plate[data-slot="0"],.top .category-stage .plate[data-slot="1"]{transform:none!important}.top .category-stage .plate[data-slot="0"]:hover,.top .category-stage .plate[data-slot="1"]:hover{transform:translateY(-5px)!important}}
 @media(max-width:600px){.top .stage.category-stage{height:330px;margin-top:15px;padding:0 53px 19px}.top .category-plates{grid-template-columns:1fr}.top .category-stage .plate img{height:218px}.top .category-stage .category-name{font-size:27px}.top .category-stage .arrow{top:93px;width:41px;height:41px}.top .category-stage .arrow.prev{left:4px}.top .category-stage .arrow.next{right:4px}.top .category-stage .arrow-label{display:none}.top .category-pagination{bottom:12px}}
 @media(prefers-reduced-motion:reduce){.top .category-stage .plate{transition:none}}
+
+.floating-cart-count[hidden]{display:none!important}
