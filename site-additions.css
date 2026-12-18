@@ -74,23 +74,23 @@ article.order-item.fc.fc-veg{--acc:#1f8a3b;--acc2:#136428}
 .fc.fc-veg .fc-flavour{color:#a31a1f}
 
 /* Christmas banners: hug the menu grid in the side gutters, sized to the space available. */
-.christmas-rail{--rail-w:min(224px,calc(50vw - 524px - 44px));position:fixed;top:max(132px,calc(50vh - 250px));width:var(--rail-w);z-index:12;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
-.christmas-rail-left{left:calc(50% - 524px - 24px - var(--rail-w))}
-.christmas-rail-right{right:calc(50% - 524px - 24px - var(--rail-w))}
+.christmas-rail{--rail-w:200px;position:fixed;top:132px;width:var(--rail-w);z-index:12;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.christmas-rail-left{left:var(--rail-x,0)}
+.christmas-rail-right{left:var(--rail-x,0)}
 body.menu-banners-visible .christmas-rail{visibility:visible;opacity:1;pointer-events:auto;transform:none}
-.christmas-banner{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;height:min(540px,calc(100vh - 160px));min-height:420px;padding:22px 14px 128px;overflow:hidden;border:1.5px solid #e0b65e;border-radius:22px;background:radial-gradient(circle at 50% 18%,#26689a 0,#0b3560 48%,#071b36 100%);color:#fff9eb;text-align:center;box-shadow:0 14px 32px #2f1a0a30,inset 0 0 0 5px #ffffff0d;text-decoration:none;isolation:isolate;transition:transform .2s,box-shadow .2s}
+.christmas-banner{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;height:min(500px,calc(100vh - 290px));min-height:400px;padding:22px 14px 128px;overflow:hidden;border:1.5px solid #e0b65e;border-radius:22px;background:radial-gradient(circle at 50% 18%,#26689a 0,#0b3560 48%,#071b36 100%);color:#fff9eb;text-align:center;box-shadow:0 14px 32px #2f1a0a30,inset 0 0 0 5px #ffffff0d;text-decoration:none;isolation:isolate;transition:transform .2s,box-shadow .2s}
 .christmas-banner:hover,.christmas-banner:focus-visible{transform:translateY(-3px);box-shadow:0 18px 38px #2f1a0a42,inset 0 0 0 5px #ffffff14}
 .christmas-banner:focus-visible{outline:3px solid #ffd56b;outline-offset:3px}
 .christmas-banner::after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:140px;background:url("christmas-gifts.png") left bottom/420px auto no-repeat;pointer-events:none}
 .christmas-rail-right .christmas-banner::after{background-position:right bottom}
 .christmas-snow{position:absolute;z-index:-1;inset:0;background-image:radial-gradient(2px 2px at 14px 22px,#fffc 95%,transparent),radial-gradient(2px 2px at 91px 65px,#fff9 95%,transparent),radial-gradient(3px 3px at 53px 126px,#fff8 95%,transparent),radial-gradient(2px 2px at 140px 100px,#fff9 95%,transparent);background-size:157px 143px;pointer-events:none}
 .christmas-kicker{display:inline-block;padding:5px 11px;border:1px solid #ffd56b80;border-radius:999px;font-size:10px;font-weight:900;letter-spacing:.16em;color:#ffd56b;background:#00142c55}
-.christmas-banner strong{display:block;margin:16px 0 8px;font:700 clamp(24px,1.9vw,34px)/1 Georgia,serif;letter-spacing:-.03em;text-shadow:0 2px 10px #00142c}
+.christmas-banner strong{display:block;margin:16px 0 8px;font:700 clamp(22px,1.6vw,30px)/1 Georgia,serif;letter-spacing:-.03em;text-shadow:0 2px 10px #00142c}
 .christmas-message{font-size:14px;line-height:1.45;color:#f7e8cd}
 .christmas-banner img{width:112%;max-width:none;height:auto;max-height:160px;object-fit:contain;margin:22px 0 22px;filter:drop-shadow(0 4px 8px #00132d)}
 .christmas-link{display:block;margin-top:auto;padding:11px 18px;border-radius:999px;background:linear-gradient(180deg,#ffd23d,#ffb400);color:#382014;font-size:13px;font-weight:900;line-height:1.1;white-space:nowrap;box-shadow:0 4px 12px #00000040}
 .christmas-banner:hover .christmas-link,.christmas-banner:focus-visible .christmas-link{background:#ffe27a}
-@media(max-width:1479px){.christmas-rail{display:none}}
+@media(max-width:1479px),(max-height:620px){.christmas-rail{display:none}}
 @media(max-height:700px){.christmas-banner{min-height:0;padding:14px 12px 96px}.christmas-banner::after{height:100px;background-size:300px auto}.christmas-banner strong{margin:10px 0 6px;font-size:26px}.christmas-banner img{max-height:80px;margin:8px 0}.christmas-message{font-size:12px}}
 @media(max-height:440px){.christmas-rail{display:none}}
 
